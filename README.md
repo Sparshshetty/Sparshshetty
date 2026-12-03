@@ -1,20 +1,16 @@
+<!-- SPARSHA PROFILE — VISUAL MODE -->
+
 <div align="center">
 
-<img src="assets/hero.svg?v=20261203" width="100%" alt="Sparsha S Shetty — animated developer workspace" />
+<img src="assets/hero.svg?v=20261203-2" width="100%" alt="Sparsha S Shetty — developer workspace" />
 
-<br/><br/>
+<br/>
 
-<img src="https://img.shields.io/badge/KARNATAKA%2C%20INDIA-0A0D16?style=flat-square&labelColor=0A0D16&color=67E8F9" alt="Karnataka, India" />
-<img src="https://img.shields.io/github/followers/Sparshshetty?style=flat-square&label=FOLLOWERS&labelColor=0A0D16&color=A78BFA" alt="GitHub followers" />
-<img src="https://img.shields.io/github/stars/Sparshshetty?style=flat-square&label=STARS&labelColor=0A0D16&color=F472B6" alt="GitHub stars" />
-
-<br/><br/>
-
-<a href="#about-me">ABOUT ME</a> &nbsp;·&nbsp;
-<a href="#selected-work">SELECTED WORK</a> &nbsp;·&nbsp;
-<a href="#experience">EXPERIENCE</a> &nbsp;·&nbsp;
-<a href="#skills">SKILLS</a> &nbsp;·&nbsp;
-<a href="#certifications">CERTIFICATIONS</a> &nbsp;·&nbsp;
+<a href="#about-me">ABOUT</a> ·
+<a href="#selected-work">WORK</a> ·
+<a href="#experience">EXPERIENCE</a> ·
+<a href="#skills">SKILLS</a> ·
+<a href="#certifications">CERTS</a> ·
 <a href="#connect">CONNECT</a>
 
 </div>
@@ -23,25 +19,31 @@
 
 <div align="center">
 
-> **I LIKE BUILDING THINGS THAT FEEL LIKE THEY BELONG TO SOMEONE.**
+### I build interfaces, systems, and ideas that are meant to be used.
+
+<sub>developer · builder · visual thinker</sub>
 
 </div>
+
+<br/>
 
 ---
 
 ## About Me
 
 <div align="center">
-<img src="assets/about-me.svg?v=20261203" width="100%" alt="Animated about me visual" />
+
+<img src="assets/about-me.svg?v=20261203-2" width="100%" alt="About Sparsha — creative developer visual" />
+
 </div>
 
-I’m **Sparsha S Shetty** — a developer who enjoys turning ideas into digital experiences that are useful, expressive, and carefully made.
+I'm **Sparsha S Shetty**. I enjoy the space where engineering and visual thinking overlap — taking an idea that exists as a rough sketch, conversation, or problem and turning it into something people can actually use.
 
-I like working where **code meets creativity**: interfaces, full-stack systems, data, AI, visual design, and the small interaction details that make something feel finished.
+I work across **frontend, full-stack development, AI/data, APIs, cloud, and product interfaces**. I care about the architecture underneath a product, but I also care about the tiny details that make the final thing feel intentional.
 
 <div align="center">
 
-**BUILD** &nbsp; → &nbsp; **EXPERIMENT** &nbsp; → &nbsp; **REFINE** &nbsp; → &nbsp; **SHIP**
+**IDEA** → **PROTOTYPE** → **BUILD** → **POLISH** → **SHIP**
 
 </div>
 
@@ -50,49 +52,61 @@ I like working where **code meets creativity**: interfaces, full-stack systems, 
 ## Selected Work
 
 <div align="center">
-<img src="assets/project-team-app.svg?v=20261203" width="94%" alt="Animated Team App project visual" />
+
+<img src="assets/project-team-app.svg?v=20261203-2" width="92%" alt="Team App visual" />
 
 ### [TEAM APP ↗](https://github.com/Sparshshetty/team-app)
 
-<sub>application · interface · development</sub>
+<sub>Application interface · full-stack development · collaboration</sub>
 
 <br/><br/>
 
-<img src="assets/project-wallet.svg?v=20261203" width="94%" alt="Animated Wallet Landing Page project visual" />
+<img src="assets/project-wallet.svg?v=20261203-2" width="92%" alt="Wallet Landing Page visual" />
 
 ### [WALLET LANDING PAGE ↗](https://github.com/Sparshshetty/wallet-landing-page-)
 
-<sub>frontend · responsive UI · visual design</sub>
+<sub>Frontend · responsive design · visual interaction</sub>
+
 </div>
+
+<br/>
 
 ---
 
 ## Experience
 
 <div align="center">
-<img src="assets/experience.svg?v=20261203" width="100%" alt="Animated experience timeline" />
+
+<img src="assets/experience.svg?v=20261203-2" width="100%" alt="Experience timeline" />
+
 </div>
 
-**Full Stack Developer Intern**  
-**Eduphoenix Solutions · Bengaluru, Karnataka**  
-`JUL 2026 — OCT 2026`
+**Full Stack Developer Intern** · **Eduphoenix Solutions, Bengaluru**  
+JUL 2026 — OCT 2026
 
-Worked across **Next.js, React, TypeScript, Tailwind CSS, MongoDB Atlas, AWS S3, JWT authentication, REST APIs, and database-backed application features**.
+Built and worked across **Next.js, React, TypeScript, Tailwind CSS, MongoDB Atlas, AWS S3, JWT authentication, REST APIs, and database-backed application features**.
+
+<div align="center">
+
+<sub>frontend → APIs → authentication → data → cloud</sub>
+
+</div>
 
 ---
 
 ## Skills
 
 <div align="center">
-<img src="assets/skills.svg?v=20261203" width="100%" alt="Animated skills constellation" />
-</div>
 
-<div align="center">
+<img src="assets/skills.svg?v=20261203-2" width="100%" alt="Skills constellation" />
 
-**Python** · **JavaScript** · **TypeScript** · **React** · **Next.js**  
-**HTML** · **CSS** · **MySQL** · **MongoDB** · **AWS**  
-**Git** · **GitHub** · **Postman** · **Figma**  
-**AI** · **REST APIs** · **PyTorch** · **CNN** · **MVC**
+<br/>
+
+<sub>
+PYTHON · JAVASCRIPT · TYPESCRIPT · REACT · NEXT.JS · HTML · CSS · MYSQL · MONGODB · AWS
+<br/>
+GIT · GITHUB · POSTMAN · FIGMA · AI · REST APIs · PYTORCH · CNN · MVC
+</sub>
 
 </div>
 
@@ -101,16 +115,52 @@ Worked across **Next.js, React, TypeScript, Tailwind CSS, MongoDB Atlas, AWS S3,
 ## Certifications
 
 <div align="center">
-<img src="assets/certifications.svg?v=20261203" width="100%" alt="Animated certifications visual" />
+
+<img src="assets/certifications.svg?v=20261203-2" width="100%" alt="Certification collection" />
+
+</div>
+
+---
+
+## A Little More Human
+
+<div align="center">
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+**01**
+
+### I NOTICE DETAILS
+
+Small interactions, spacing, hierarchy, motion and the stuff people usually notice without knowing why.
+
+</td>
+<td width="33%" align="center">
+
+**02**
+
+### I LIKE HARD PROBLEMS
+
+If something is confusing, broken, or inefficient, I want to understand the *why* before patching the *what*.
+
+</td>
+<td width="33%" align="center">
+
+**03**
+
+### I KEEP EXPERIMENTING
+
+New frameworks, new interfaces, AI, data, visual ideas — I learn best by making something real.
+
+</td>
+</tr>
+</table>
 
 <br/>
 
-`2026` · **AI First Master Class** · CreatingMinds  
-`2025` · **Secure SDLC** · eMudhra  
-`2025` · **Adobe Illustrator Workshop** · UI/UX & Visual Design  
-`2024` · **Micro Degree in JavaScript**  
-`2024` · **Accounts & Financial Management** · SDM College  
-`2023` · **Digital Marketing** · SDM College
+<sub>no big philosophy here — just a person who likes making things and making them better.</sub>
 
 </div>
 
@@ -120,7 +170,7 @@ Worked across **Next.js, React, TypeScript, Tailwind CSS, MongoDB Atlas, AWS S3,
 
 <div align="center">
 
-<img src="assets/connect.svg?v=20261203" width="100%" alt="Animated connection visual" />
+<img src="assets/connect.svg?v=20261203-2" width="100%" alt="Let's connect visual" />
 
 <br/><br/>
 
@@ -136,6 +186,8 @@ Worked across **Next.js, React, TypeScript, Tailwind CSS, MongoDB Atlas, AWS S3,
 
 <br/><br/>
 
-**BUILD THINGS. MAKE THEM FEEL LIKE YOURS.**
+<sub>Thanks for scrolling this far. Now go build something interesting.</sub>
 
 </div>
+
+<!-- end -->
