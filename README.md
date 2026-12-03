@@ -6,13 +6,13 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/BASED_IN-KARNATAKA%2C%20INDIA-0B0B0F?style=flat-square&labelColor=0B0B0F&color=67E8F9" alt="Based in Karnataka, India" />
+<img src="https://img.shields.io/badge/KARNATAKA%2C%20INDIA-0B0B0F?style=flat-square&labelColor=0B0B0F&color=67E8F9" alt="Karnataka, India" />
 <img src="https://img.shields.io/github/followers/Sparshshetty?style=flat-square&label=FOLLOWERS&labelColor=0B0B0F&color=A78BFA" alt="GitHub followers" />
 <img src="https://img.shields.io/github/stars/Sparshshetty?style=flat-square&label=STARS&labelColor=0B0B0F&color=F472B6" alt="GitHub stars" />
 
 <br/><br/>
 
-<a href="#about">ABOUT</a> &nbsp;·&nbsp;
+<a href="#about-me">ABOUT ME</a> &nbsp;·&nbsp;
 <a href="#projects">PROJECTS</a> &nbsp;·&nbsp;
 <a href="#experience">EXPERIENCE</a> &nbsp;·&nbsp;
 <a href="#skills">SKILLS</a> &nbsp;·&nbsp;
@@ -23,36 +23,21 @@
 
 <br/>
 
-<img src="assets/section.svg" width="100%" alt="" />
+---
 
-## About
+## About Me
 
 <div align="center">
-
-### I LIKE MAKING IDEAS FEEL REAL.
-
+<img src="assets/about-me.svg" width="100%" alt="Animated About Me visual" />
 </div>
 
-I’m **Sparsha S Shetty** — a developer who enjoys building things that are useful, polished, and a little different from the usual.
+I’m **Sparsha S Shetty** — a developer who likes making useful things feel polished, expressive, and distinctly their own.
 
-I’m interested in the space where **technology meets creativity**: turning rough ideas into interfaces, connecting them to real systems, experimenting with data and AI, and obsessing over the details that make a product feel finished.
-
-<br/>
-
-<table>
-<tr>
-<td width="25%" align="center">✦<br/><b>CURIOUS</b><br/><sub>Always exploring.</sub></td>
-<td width="25%" align="center">◈<br/><b>CREATIVE</b><br/><sub>Ideas deserve personality.</sub></td>
-<td width="25%" align="center">⌘<br/><b>TECHNICAL</b><br/><sub>Build it properly.</sub></td>
-<td width="25%" align="center">↗<br/><b>ITERATIVE</b><br/><sub>Make it better.</sub></td>
-</tr>
-</table>
-
-<br/>
+I enjoy the space where **technology meets creativity**: turning rough ideas into interfaces, connecting them to real systems, experimenting with data and AI, and paying attention to the details that make a product feel finished.
 
 <div align="center">
 
-`THINK` → `DESIGN` → `BUILD` → `BREAK` → `REFINE`
+`BUILD` &nbsp; → &nbsp; `EXPERIMENT` &nbsp; → &nbsp; `REFINE`
 
 </div>
 
@@ -62,215 +47,101 @@ I’m interested in the space where **technology meets creativity**: turning rou
 
 <div align="center">
 
-### REAL REPOSITORIES. REAL BUILDS.
-
-</div>
-
-<div align="center">
-
-<a href="https://github.com/Sparshshetty/team-app">
-<img src="assets/project-team-app.svg" width="100%" alt="Team App project preview" />
-</a>
+<img src="assets/project-team-app.svg" width="86%" alt="Animated Team App project visual" />
 
 <br/>
 
 <a href="https://github.com/Sparshshetty/team-app"><strong>TEAM APP ↗</strong></a>
-&nbsp;&nbsp; <sub>application · interface · development</sub>
+
+<sub>application · interface · development</sub>
 
 <br/><br/>
 
-<a href="https://github.com/Sparshshetty/wallet-landing-page-">
-<img src="assets/project-wallet.svg" width="100%" alt="Wallet Landing Page project preview" />
-</a>
+<img src="assets/project-wallet.svg" width="86%" alt="Animated Wallet Landing Page project visual" />
 
 <br/>
 
 <a href="https://github.com/Sparshshetty/wallet-landing-page-"><strong>WALLET LANDING PAGE ↗</strong></a>
-&nbsp;&nbsp; <sub>frontend · responsive UI · visual design</sub>
+
+<sub>frontend · responsive UI · visual design</sub>
 
 </div>
 
-<br/>
-
-<div align="center">
-
-**THESE AREN'T MOCK PROJECT CARDS — THEY OPEN THE ACTUAL REPOSITORIES.**
-
-<a href="https://github.com/Sparshshetty?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0B0B0F?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" />
-</a>
-
-</div>
-
-<img src="assets/section.svg" width="100%" alt="" />
+---
 
 ## Experience
 
 <div align="center">
-
-### WHERE I LEARNED TO BUILD FOR REAL.
-
+<img src="assets/experience.svg" width="100%" alt="Animated experience timeline" />
 </div>
 
 ### Full Stack Developer Intern
-**Eduphoenix Solutions · Bengaluru, Karnataka**
-
+**Eduphoenix Solutions · Bengaluru, Karnataka**  
 `JUL 2026 — OCT 2026`
 
 Worked across **Next.js, React, TypeScript, Tailwind CSS, MongoDB Atlas, AWS S3, JWT authentication, REST APIs, and database-backed application features**.
 
 Built and tested application modules, API routes, schemas, authentication flows, storage workflows, and integrations.
 
-<br/>
-
-<div align="center">
-
-`FRONTEND` · `BACKEND` · `DATABASES` · `APIs` · `CLOUD`
-
-</div>
-
-<img src="assets/section.svg" width="100%" alt="" />
+---
 
 ## Skills
 
 <div align="center">
-
-### TOOLS, SYSTEMS & THINGS I BUILD WITH
-
-<br/>
-
-<a href="https://www.python.org/" title="Python"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" alt="Python" /></a>
-&nbsp;
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" alt="JavaScript" /></a>
-&nbsp;
-<a href="https://www.typescriptlang.org/" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" alt="TypeScript" /></a>
-&nbsp;
-<a href="https://react.dev/" title="React"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" alt="React" /></a>
-&nbsp;
-<a href="https://nextjs.org/" title="Next.js"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" alt="Next.js" /></a>
-&nbsp;
-<a href="https://www.w3.org/html/" title="HTML"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" alt="HTML" /></a>
-&nbsp;
-<a href="https://www.w3.org/Style/CSS/" title="CSS"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" alt="CSS" /></a>
-
-<br/><br/>
-
-<a href="https://www.mysql.com/" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="48" alt="MySQL" /></a>
-&nbsp;
-<a href="https://www.mongodb.com/" title="MongoDB"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="48" alt="MongoDB" /></a>
-&nbsp;
-<a href="https://aws.amazon.com/" title="AWS"><img src="https://skillicons.dev/icons?i=aws&theme=dark" width="48" alt="AWS" /></a>
-&nbsp;
-<a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" alt="Git" /></a>
-&nbsp;
-<a href="https://github.com/" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" alt="GitHub" /></a>
-&nbsp;
-<a href="https://www.postman.com/" title="Postman"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="48" alt="Postman" /></a>
-&nbsp;
-<a href="https://www.figma.com/" title="Figma"><img src="https://skillicons.dev/icons?i=figma&theme=dark" width="48" alt="Figma" /></a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/AI-67E8F9?style=flat-square" alt="AI" />
-<img src="https://img.shields.io/badge/REST_APIs-A78BFA?style=flat-square" alt="REST APIs" />
-<img src="https://img.shields.io/badge/PyTorch-F472B6?style=flat-square" alt="PyTorch" />
-<img src="https://img.shields.io/badge/CNN-67E8F9?style=flat-square" alt="CNN" />
-<img src="https://img.shields.io/badge/MVC-A78BFA?style=flat-square" alt="MVC" />
-
-<br/><br/>
-
-<sub>Hover over an icon to reveal its name.</sub>
-
+<img src="assets/skills.svg" width="100%" alt="Animated skills constellation" />
 </div>
-
-<img src="assets/section.svg" width="100%" alt="" />
-
-## Certifications & Trainings
-
-<table>
-<tr>
-<td width="70%"><b>AI First Master Class</b><br/><sub>CreatingMinds</sub></td>
-<td align="right">2026</td>
-</tr>
-<tr>
-<td><b>Secure SDLC</b><br/><sub>eMudhra</sub></td>
-<td align="right">2025</td>
-</tr>
-<tr>
-<td><b>Adobe Illustrator Workshop</b><br/><sub>UI/UX & Visual Design</sub></td>
-<td align="right">2025</td>
-</tr>
-<tr>
-<td><b>Micro Degree in JavaScript</b></td>
-<td align="right">2024</td>
-</tr>
-<tr>
-<td><b>Accounts & Financial Management</b><br/><sub>SDM College</sub></td>
-<td align="right">2024</td>
-</tr>
-<tr>
-<td><b>Digital Marketing</b><br/><sub>SDM College</sub></td>
-<td align="right">2023</td>
-</tr>
-</table>
-
-<img src="assets/section.svg" width="100%" alt="" />
-
-## Beyond the Code
 
 <div align="center">
 
-### I DON'T WANT MY WORK TO LOOK LIKE EVERYONE ELSE'S.
+**Python** · **JavaScript** · **TypeScript** · **React** · **Next.js** · **HTML** · **CSS**  
+**MySQL** · **MongoDB** · **AWS** · **Git** · **GitHub** · **Postman** · **Figma**  
+**AI** · **REST APIs** · **PyTorch** · **CNN** · **MVC**
 
 </div>
 
-I care about the **feel** of a digital experience — the visual rhythm, the tiny interaction details, the way information is presented, and whether the final result has an identity of its own.
+---
+
+## Certifications & Trainings
+
+<div align="center">
+<img src="assets/certifications.svg" width="100%" alt="Animated certifications and trainings visual" />
+</div>
+
+<div align="center">
+
+`2026` — AI First Master Class · CreatingMinds  
+`2025` — Secure SDLC · eMudhra  
+`2025` — Adobe Illustrator Workshop · UI/UX & Visual Design  
+`2024` — Micro Degree in JavaScript  
+`2024` — Accounts & Financial Management · SDM College  
+`2023` — Digital Marketing · SDM College
+
+</div>
+
+---
+
+## A Little More About Me
+
+<div align="center">
+
+### I LIKE THE PART WHERE AN IDEA STARTS LOOKING REAL.
+
+I care about the **feel** of a digital experience — the visual rhythm, the interaction details, the way information is presented, and whether the final result has an identity of its own.
 
 I enjoy experimenting with **interfaces, visual systems, creative layouts, AI-assisted ideas, and new ways of presenting technical work**.
 
 <br/>
 
-<table>
-<tr>
-<td align="center" width="33%">
+`NOTICE` &nbsp;&nbsp; `QUESTION` &nbsp;&nbsp; `EXPERIMENT` &nbsp;&nbsp; `BUILD` &nbsp;&nbsp; `SHIP`
 
-**01**
+</div>
 
-### NOTICE
+---
 
-Find the detail.
-
-</td>
-<td align="center" width="33%">
-
-**02**
-
-### PLAY
-
-Try the unusual.
-
-</td>
-<td align="center" width="33%">
-
-**03**
-
-### SHIP
-
-Make it real.
-
-</td>
-</tr>
-</table>
-
-<img src="assets/section.svg" width="100%" alt="" />
-
-## Let's Connect
+## Let’s Connect
 
 <div align="center">
-
-### LET'S MAKE SOMETHING PEOPLE REMEMBER.
-
-**Ideas are easy. Making them feel inevitable is the fun part.**
+<img src="assets/connect.svg" width="100%" alt="Animated connect visual" />
 
 <br/><br/>
 
@@ -286,10 +157,6 @@ Make it real.
 
 <br/><br/>
 
-<img src="assets/footer.svg" width="100%" alt="Animated footer" />
-
-### BUILT WITH CURIOSITY. FINISHED WITH CRAFT.
-
-<sub>Thanks for stopping by.</sub>
+<sub>BUILD THINGS. MAKE THEM FEEL LIKE YOURS.</sub>
 
 </div>
