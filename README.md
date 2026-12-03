@@ -66,49 +66,29 @@ I’m interested in the space where **technology meets creativity**: turning rou
 
 </div>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-### 01 / Team App
-
-**Application · UI · Development**
-
-A practical application project built around creating a usable digital experience and structuring the code for real-world development.
+<a href="https://github.com/Sparshshetty/team-app">
+<img src="assets/project-team-app.svg" width="100%" alt="Team App project preview" />
+</a>
 
 <br/>
 
-<a href="https://github.com/Sparshshetty/team-app" title="Open Team App repository">
-<img src="https://img.shields.io/badge/OPEN_REPOSITORY-67E8F9?style=for-the-badge&logo=github&logoColor=black" alt="Open Team App repository" />
-</a>
+<a href="https://github.com/Sparshshetty/team-app"><strong>TEAM APP ↗</strong></a>
+&nbsp;&nbsp; <sub>application · interface · development</sub>
 
 <br/><br/>
 
-<img src="https://img.shields.io/github/last-commit/Sparshshetty/team-app?style=flat-square&label=last%20commit" alt="Team App last commit" />
-
-</td>
-
-<td width="50%" valign="top">
-
-### 02 / Wallet Landing Page
-
-**Frontend · UI · Responsive Design**
-
-A focused landing-page build centred around responsive presentation, interface structure, and visual polish.
+<a href="https://github.com/Sparshshetty/wallet-landing-page-">
+<img src="assets/project-wallet.svg" width="100%" alt="Wallet Landing Page project preview" />
+</a>
 
 <br/>
 
-<a href="https://github.com/Sparshshetty/wallet-landing-page-" title="Open Wallet Landing Page repository">
-<img src="https://img.shields.io/badge/OPEN_REPOSITORY-A78BFA?style=for-the-badge&logo=github&logoColor=white" alt="Open Wallet Landing Page repository" />
-</a>
+<a href="https://github.com/Sparshshetty/wallet-landing-page-"><strong>WALLET LANDING PAGE ↗</strong></a>
+&nbsp;&nbsp; <sub>frontend · responsive UI · visual design</sub>
 
-<br/><br/>
-
-<img src="https://img.shields.io/github/last-commit/Sparshshetty/wallet-landing-page-?style=flat-square&label=last%20commit" alt="Wallet Landing Page last commit" />
-
-</td>
-</tr>
-</table>
+</div>
 
 <br/>
 
@@ -155,7 +135,7 @@ Built and tested application modules, API routes, schemas, authentication flows,
 
 <div align="center">
 
-### THE STACK I LIKE TO PLAY WITH
+### TOOLS, SYSTEMS & THINGS I BUILD WITH
 
 <br/>
 
@@ -288,9 +268,9 @@ Make it real.
 
 <div align="center">
 
-### GOT AN INTERESTING IDEA?
+### LET'S MAKE SOMETHING PEOPLE REMEMBER.
 
-**Let's build something worth opening twice.**
+**Ideas are easy. Making them feel inevitable is the fun part.**
 
 <br/><br/>
 
@@ -308,8 +288,8 @@ Make it real.
 
 <img src="assets/footer.svg" width="100%" alt="Animated footer" />
 
-### BUILD IT. BREAK IT. MAKE IT BETTER.
+### BUILT WITH CURIOSITY. FINISHED WITH CRAFT.
 
-<sub>Curiosity starts the idea. Craft makes people remember it.</sub>
+<sub>Thanks for stopping by.</sub>
 
 </div>
