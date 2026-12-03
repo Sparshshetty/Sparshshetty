@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-label="Wallet Landing Page project preview">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10091C"/><stop offset=".5" stop-color="#17122A"/><stop offset="1" stop-color="#08151D"/></linearGradient><linearGradient id="g" x2="1"><stop stop-color="#F472B6"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#67E8F9"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="12"/></filter></defs>
+<rect width="900" height="520" rx="32" fill="url(#bg)"/>
+<circle cx="740" cy="120" r="170" fill="#F472B6" opacity=".10" filter="url(#glow)"/>
+<circle cx="170" cy="390" r="150" fill="#67E8F9" opacity=".08" filter="url(#glow)"/>
+<rect x="55" y="48" width="790" height="424" rx="22" fill="#0B0F1D" stroke="#3A3151"/>
+<rect x="55" y="48" width="790" height="52" rx="22" fill="#131326"/>
+<text x="88" y="81" fill="#F472B6" font-family="monospace" font-size="14">WALLET / LANDING EXPERIENCE</text>
+<text x="86" y="176" fill="#F8FAFC" font-family="Arial" font-size="54" font-weight="800">MOVE MONEY.</text>
+<text x="86" y="231" fill="#F8FAFC" font-family="Arial" font-size="54" font-weight="800">MOVE FORWARD.</text>
+<rect x="88" y="267" width="170" height="38" rx="19" fill="url(#g)"/>
+<text x="130" y="291" fill="#090B18" font-family="monospace" font-size="12" font-weight="700">GET STARTED ↗</text>
+<rect x="555" y="145" width="205" height="245" rx="28" fill="#111827" stroke="#A78BFA" stroke-opacity=".45" transform="rotate(8 657 267)"/>
+<rect x="585" y="174" width="145" height="88" rx="15" fill="#0B1020"/>
+<text x="607" y="201" fill="#64748B" font-family="monospace" font-size="10">BALANCE</text>
+<text x="606" y="232" fill="#F8FAFC" font-family="Arial" font-size="25" font-weight="700">$24,860</text>
+<path d="M600 294 C620 270 632 315 650 286 S685 275 715 245" fill="none" stroke="url(#g)" stroke-width="5"/>
+<circle cx="715" cy="245" r="6" fill="#67E8F9"/>
+<rect x="580" y="338" width="150" height="9" rx="4" fill="#26344B"/>
+<text x="88" y="495" fill="#64748B" font-family="monospace" font-size="12" letter-spacing="3">02 — WALLET LANDING PAGE</text>
+</svg>
