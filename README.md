@@ -113,7 +113,7 @@ Worked across **Next.js, React, TypeScript, Tailwind CSS, MongoDB Atlas, AWS S3,
 
 <a href="https://github.com/Sparshshetty"><img src="https://img.shields.io/badge/GITHUB-0B2340?style=for-the-badge&logo=github&logoColor=68D2FF" alt="GitHub" /></a>
 
-[✉️ sparshas874@gmail.com](mailto:sparshas874@gmail.com)
+[✉️ sparshas874@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=sparshas874%40gmail.com)
 
 <br/><br/>
 
