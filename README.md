@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg?v=20261204-3" width="100%" alt="Sparsha S Shetty — developer workspace" />
+<img src="assets/hero.svg?v=20261204-4" width="100%" alt="Sparsha S Shetty — animated developer workspace" />
 
 <br/>
 
@@ -9,6 +9,7 @@
 <a href="#experience">EXPERIENCE</a> &nbsp;·&nbsp;
 <a href="#toolkit">TOOLKIT</a> &nbsp;·&nbsp;
 <a href="#certifications">CERTIFICATIONS</a> &nbsp;·&nbsp;
+<a href="#commit-log">ACTIVITY</a> &nbsp;·&nbsp;
 <a href="#connect">CONNECT</a>
 
 <br/><br/>
@@ -19,10 +20,10 @@
 
 ---
 
-## 01 — About
+## About
 
 <div align="center">
-<img src="assets/about-me.svg?v=20261204-3" width="100%" alt="About Sparsha" />
+<img src="assets/about-me.svg?v=20261204-4" width="100%" alt="About Sparsha" />
 </div>
 
 I'm **Sparsha S Shetty**, a developer who enjoys the space where engineering and visual thinking meet. I like turning rough ideas into useful, polished digital experiences — from frontend interfaces and full-stack applications to APIs, data and AI-driven experiments.
@@ -31,10 +32,11 @@ I care about how a product works, how it feels, and the details that make the ex
 
 ---
 
-## 02 — Selected Work
+## Selected Work
 
 <div align="center">
-<img src="assets/project-team-app.svg?v=20261204-3" width="100%" alt="Team App project preview" />
+
+<img src="assets/project-team-app.svg?v=20261204-4" width="100%" alt="Animated Team App project panel" />
 
 ### [TEAM APP ↗](https://github.com/Sparshshetty/team-app)
 
@@ -42,42 +44,43 @@ I care about how a product works, how it feels, and the details that make the ex
 
 <br/>
 
-<img src="assets/project-wallet.svg?v=20261204-3" width="100%" alt="Wallet Landing Page project preview" />
+<img src="assets/project-wallet.svg?v=20261204-4" width="100%" alt="Animated Wallet Landing Page project panel" />
 
 ### [WALLET LANDING PAGE ↗](https://github.com/Sparshshetty/wallet-landing-page-)
 
 <sub>Frontend · responsive design · visual interaction</sub>
+
 </div>
 
 ---
 
-## 03 — Experience
+## Experience
 
 <div align="center">
-<img src="assets/experience.svg?v=20261204-3" width="100%" alt="Experience at Eduphoenix Solutions" />
+<img src="assets/experience.svg?v=20261204-4" width="100%" alt="Experience at Eduphoenix Solutions" />
 </div>
 
 Worked across **Next.js, React, TypeScript, Tailwind CSS, MongoDB Atlas, AWS S3, JWT authentication, REST APIs, and database-backed application features.**
 
 ---
 
-## 04 — Toolkit
+## Toolkit
 
 <div align="center">
-<img src="assets/skills.svg?v=20261204-3" width="100%" alt="Skills grouped by discipline" />
+<img src="assets/skills.svg?v=20261204-4" width="100%" alt="Skills grouped by discipline" />
 </div>
 
 ---
 
-## 05 — Certifications
+## Certifications
 
 <div align="center">
-<img src="assets/certifications.svg?v=20261204-3" width="100%" alt="Certifications and learning" />
+<img src="assets/certifications.svg?v=20261204-4" width="100%" alt="Certifications and learning" />
 </div>
 
 ---
 
-## 06 — A Little More Human
+## A Little More Human
 
 <div align="center">
 
@@ -89,28 +92,26 @@ Worked across **Next.js, React, TypeScript, Tailwind CSS, MongoDB Atlas, AWS S3,
 
 ---
 
-## 07 — Commit Log
+## Commit Log
 
 <div align="center">
 
 *A year of building, one contribution at a time.*
 
-<img src="https://ghchart.rshah.org/dc4778/Sparshshetty" alt="Sparsha's GitHub contribution graph" width="100%" />
+<img src="https://ghchart.rshah.org/39d5ff/Sparshshetty" alt="Sparsha's GitHub contribution graph" width="100%" />
 
 </div>
 
 ---
 
-## 08 — Connect
+## Connect
 
 <div align="center">
-<img src="assets/connect.svg?v=20261204-3" width="100%" alt="Let's connect" />
+<img src="assets/connect.svg?v=20261204-4" width="100%" alt="Let's connect" />
 
 <br/>
 
-<a href="https://github.com/Sparshshetty"><img src="https://img.shields.io/badge/GITHUB-24101D?style=for-the-badge&logo=github&logoColor=F5DCE6" alt="GitHub" /></a>
-&nbsp;
-<a href="mailto:sparshas874@gmail.com"><img src="https://img.shields.io/badge/EMAIL-24101D?style=for-the-badge&logo=gmail&logoColor=F5DCE6" alt="Email" /></a>
+<a href="https://github.com/Sparshshetty"><img src="https://img.shields.io/badge/GITHUB-0B2340?style=for-the-badge&logo=github&logoColor=68D2FF" alt="GitHub" /></a>
 
 <br/><br/>
 
