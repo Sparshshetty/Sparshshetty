@@ -111,12 +111,19 @@ Worked across **Next.js, React, TypeScript, Tailwind CSS, MongoDB Atlas, AWS S3,
 
 <br/>
 
-<a href="https://github.com/Sparshshetty"><img src="https://img.shields.io/badge/GITHUB-0B2340?style=for-the-badge&logo=github&logoColor=68D2FF" alt="GitHub" /></a>
+<sub>got an idea, a question, or a bug with a dramatic backstory?</sub>
 
-[✉️ sparshas874@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=sparshas874%40gmail.com)
+<br/>
+<sub>my inbox is open. no formalities required :)</sub>
 
 <br/><br/>
 
-<sub>Thanks for stopping by. Keep creating things that matter.</sub>
+<a href="https://github.com/Sparshshetty"><img src="https://img.shields.io/badge/GITHUB-0B2340?style=for-the-badge&logo=github&logoColor=68D2FF" alt="GitHub" /></a>
+&nbsp;&nbsp;
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=sparshas874%40gmail.com"><img src="https://img.shields.io/badge/SAY_HEY-0B2340?style=for-the-badge&logo=gmail&logoColor=68D2FF" alt="Email Sparsha" /></a>
+
+<br/><br/>
+
+<sub>made with curiosity, too many tabs, and probably coffee ☕</sub>
 
 </div>
