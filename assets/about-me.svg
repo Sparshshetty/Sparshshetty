@@ -1,19 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Animated about me visual">
-<defs><linearGradient id="g" x2="1"><stop stop-color="#67E8F9"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/></linearGradient><filter id="b"><feGaussianBlur stdDeviation="18"/></filter></defs>
-<rect width="1200" height="360" rx="28" fill="#080B17"/>
-<circle cx="820" cy="170" r="120" fill="#A78BFA" opacity=".10" filter="url(#b)"/><circle cx="1010" cy="220" r="100" fill="#67E8F9" opacity=".08" filter="url(#b)"/>
-<g transform="translate(75 65)">
-<circle cx="115" cy="115" r="78" fill="none" stroke="url(#g)" stroke-width="2" stroke-dasharray="7 9"><animateTransform attributeName="transform" type="rotate" from="0 115 115" to="360 115 115" dur="18s" repeatCount="indefinite"/></circle>
-<circle cx="115" cy="115" r="51" fill="#111827" stroke="#334155"/>
-<path d="M90 121q25-28 50 0" fill="none" stroke="#67E8F9" stroke-width="3"/><circle cx="100" cy="103" r="4" fill="#A78BFA"/><circle cx="130" cy="103" r="4" fill="#F472B6"/>
-<text x="115" y="157" text-anchor="middle" fill="#F8FAFC" font-family="Arial" font-size="13" font-weight="700">THE HUMAN</text>
-</g>
-<g font-family="Arial,Helvetica,sans-serif">
-<text x="285" y="93" fill="#A78BFA" font-family="monospace" font-size="12" letter-spacing="4">ABOUT ME / 01</text>
-<text x="285" y="138" fill="#F8FAFC" font-size="35" font-weight="800">CURIOUS BY DEFAULT.</text>
-<text x="285" y="177" fill="#CBD5E1" font-size="18">I like turning rough ideas into useful, polished</text>
-<text x="285" y="204" fill="#CBD5E1" font-size="18">digital experiences — then pushing them one step further.</text>
-<g fill="#0F172A" stroke="#334155"><rect x="285" y="238" width="170" height="48" rx="24"/><rect x="468" y="238" width="170" height="48" rx="24"/><rect x="651" y="238" width="170" height="48" rx="24"/></g>
-<g fill="#F8FAFC" font-size="13" font-weight="700"><text x="370" y="268" text-anchor="middle">BUILD</text><text x="553" y="268" text-anchor="middle">EXPERIMENT</text><text x="736" y="268" text-anchor="middle">REFINE</text></g>
-<path d="M845 95h235M845 116h175M845 137h210M845 158h145" stroke="url(#g)" stroke-width="3" stroke-linecap="round"><animate attributeName="stroke-dashoffset" values="0;70;0" dur="4s" repeatCount="indefinite"/></path>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="About Sparsha">
+<rect width="1200" height="310" rx="24" fill="#100811" stroke="#613047"/><rect x="18" y="18" width="1164" height="274" rx="18" fill="#1b0d19"/>
+<text x="58" y="67" fill="#f2b6ca" font-family="monospace" font-size="12" letter-spacing="4">01 / ABOUT</text><text x="58" y="127" fill="#fff4f7" font-family="Georgia,serif" font-size="43">Hello, I'm Sparsha.</text><text x="58" y="174" fill="#bda8b3" font-family="Arial" font-size="18">I enjoy building across frontend, full-stack development, AI/data and APIs.</text><text x="58" y="204" fill="#bda8b3" font-family="Arial" font-size="18">I care about the logic beneath a product and the details people feel.</text>
+<g font-family="monospace" font-size="12"><rect x="58" y="236" width="160" height="34" rx="17" fill="#251020" stroke="#613047"/><text x="138" y="258" text-anchor="middle" fill="#f2b6ca">01  DESIGN</text><rect x="232" y="236" width="160" height="34" rx="17" fill="#251020" stroke="#613047"/><text x="312" y="258" text-anchor="middle" fill="#f2b6ca">02  DEVELOP</text><rect x="406" y="236" width="160" height="34" rx="17" fill="#251020" stroke="#613047"/><text x="486" y="258" text-anchor="middle" fill="#f2b6ca">03  REFINE</text></g>
+<path d="M820 70H1135M820 91H1080M820 112H1110" stroke="#e33b78" stroke-width="2" opacity=".6"/><text x="820" y="170" fill="#fff4f7" font-family="Georgia,serif" font-size="32" font-style="italic">Curiosity,</text><text x="820" y="210" fill="#fff4f7" font-family="Georgia,serif" font-size="32" font-style="italic">with intention.</text><text x="820" y="254" fill="#f2b6ca" font-family="monospace" font-size="11" letter-spacing="2">IDEA → EXPERIENCE</text></svg>
