@@ -1,1 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250"><style>.line{animation:p 3s ease-in-out infinite}@keyframes p{50%{opacity:.25}}</style><rect width="1200" height="250" rx="24" fill="#071426" stroke="#2f78b8"/><text x="600" y="55" text-anchor="middle" fill="#68d2ff" font-family="monospace" font-size="12" letter-spacing="4">THE NEXT CONVERSATION</text><text x="600" y="119" text-anchor="middle" fill="#f2f7ff" font-family="Georgia,serif" font-size="43">Let's build something worth sharing.</text><text x="600" y="157" text-anchor="middle" fill="#b5c7dc" font-family="Arial" font-size="16">Have an idea, an opportunity, or just want to talk tech?</text><path class="line" d="M390 194H810" stroke="#55d6ff" stroke-width="2"/><circle cx="390" cy="194" r="4" fill="#55d6ff"/><circle cx="810" cy="194" r="4" fill="#55d6ff"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250"><style>.line{animation:p 3s ease-in-out infinite}@keyframes p{50%{opacity:.25}}</style><rect width="1200" height="250" rx="24" fill="#071426" stroke="#2f78b8"/><text x="600" y="55" text-anchor="middle" fill="#68d2ff" font-family="monospace" font-size="12" letter-spacing="4">THE NEXT CONVERSATION</text><text x="600" y="119" text-anchor="middle" fill="#f2f7ff" font-family="Georgia,serif" font-size="43">Let's build something worth sharing.</text><text x="600" y="157" text-anchor="middle" fill="#b5c7dc" font-family="Arial" font-size="16">Have an idea, an opportunity, or just want to talk tech?</text><path class="line" d="M390 194H810" stroke="#55d6ff" stroke-width="2"/><circle cx="390" cy="194" r="4" fill="#55d6ff"/><circle cx="810" cy="194" r="4" fill="#55d6ff"/>
+<style>
+.motion-sweep{stroke-dasharray:70 900;animation:motionDash 7s linear infinite}
+.motion-orbit{transform-box:fill-box;transform-origin:center;animation:motionOrbit 12s linear infinite}
+.motion-pulse{transform-box:fill-box;transform-origin:center;animation:motionPulse 2.8s ease-in-out infinite}
+.motion-drift{animation:motionDrift 5s ease-in-out infinite}
+@keyframes motionDash{to{stroke-dashoffset:-970}}
+@keyframes motionOrbit{to{transform:rotate(360deg)}}
+@keyframes motionPulse{0%,100%{opacity:.28;transform:scale(.86)}50%{opacity:1;transform:scale(1.16)}}
+@keyframes motionDrift{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){.motion-sweep,.motion-orbit,.motion-pulse,.motion-drift{animation:none}}
+</style>
+<g pointer-events="none" fill="none">
+ <path class="motion-sweep" d="M18 234H1182" stroke="#59d9ff" stroke-width="1.5" opacity=".75"/>
+ <g class="motion-orbit" transform="translate(1134 34)">
+  <circle r="20" stroke="#55d6ff" stroke-width="1" opacity=".45"/>
+  <circle r="29" stroke="#55d6ff" stroke-width="1" stroke-dasharray="3 8" opacity=".7"/>
+  <circle cx="29" cy="0" r="3" fill="#8be7ff" stroke="none"/>
+ </g>
+ <circle class="motion-pulse" cx="1158" cy="210" r="5" fill="#68d2ff" opacity=".8"/>
+ <circle class="motion-drift" cx="1110" cy="210" r="3" fill="#68d2ff" opacity=".65"/>
+</g></svg>
