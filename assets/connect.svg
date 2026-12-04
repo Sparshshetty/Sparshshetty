@@ -1,11 +1,2 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Animated connect visual">
-<defs><linearGradient id="g" x2="1"><stop stop-color="#67E8F9"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/></linearGradient><filter id="b"><feGaussianBlur stdDeviation="15"/></filter></defs>
-<rect width="1200" height="300" rx="28" fill="#080B17"/>
-<circle cx="600" cy="145" r="100" fill="#A78BFA" opacity=".08" filter="url(#b)"/>
-<text x="600" y="82" text-anchor="middle" fill="#A78BFA" font-family="monospace" font-size="12" letter-spacing="4">OPEN INVITATION</text>
-<text x="600" y="128" text-anchor="middle" fill="#F8FAFC" font-family="Arial" font-size="34" font-weight="800">LET'S BUILD SOMETHING GOOD.</text>
-<text x="600" y="158" text-anchor="middle" fill="#94A3B8" font-family="Arial" font-size="16">A message, an idea, a weird concept — send it.</text>
-<g fill="#0F172A" stroke="url(#g)" stroke-width="2"><rect x="420" y="195" width="155" height="44" rx="22"/><rect x="595" y="195" width="185" height="44" rx="22"/></g>
-<text x="497" y="222" text-anchor="middle" fill="#F8FAFC" font-family="monospace" font-size="11" font-weight="700">GITHUB ↗</text><text x="687" y="222" text-anchor="middle" fill="#F8FAFC" font-family="monospace" font-size="11" font-weight="700">EMAIL ↗</text>
-<circle cx="190" cy="145" r="4" fill="#67E8F9"><animate attributeName="cx" values="190;300;190" dur="5s" repeatCount="indefinite"/></circle><circle cx="1010" cy="145" r="4" fill="#F472B6"><animate attributeName="cx" values="1010;900;1010" dur="5s" repeatCount="indefinite"/></circle>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Connect with Sparsha">
+<rect width="1200" height="250" rx="24" fill="#100811" stroke="#613047"/><text x="600" y="55" text-anchor="middle" fill="#f2b6ca" font-family="monospace" font-size="12" letter-spacing="4">05 / THE NEXT CONVERSATION</text><text x="600" y="119" text-anchor="middle" fill="#fff4f7" font-family="Georgia,serif" font-size="43">Let's build something worth sharing.</text><text x="600" y="157" text-anchor="middle" fill="#bda8b3" font-family="Arial" font-size="16">Have an idea, an opportunity, or just want to talk tech?</text><path d="M390 194H810" stroke="#e33b78" stroke-width="2"/><circle cx="390" cy="194" r="4" fill="#e33b78"/><circle cx="810" cy="194" r="4" fill="#e33b78"/></svg>
