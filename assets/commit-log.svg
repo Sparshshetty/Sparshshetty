@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Animated GitHub activity heading">
+<defs><linearGradient id="bg" x2="1"><stop stop-color="#071426"/><stop offset=".55" stop-color="#102c4d"/><stop offset="1" stop-color="#071426"/></linearGradient></defs>
+<rect width="1200" height="190" rx="22" fill="url(#bg)" stroke="#2f78b8"/>
+<style>
+.signal{animation:signal 3s ease-in-out infinite}.trace{stroke-dasharray:12 14;animation:trace 12s linear infinite}.node{transform-box:fill-box;transform-origin:center;animation:node 2.2s ease-in-out infinite alternate}
+@keyframes signal{0%,100%{opacity:.4}50%{opacity:1}}
+@keyframes trace{to{stroke-dashoffset:-260}}
+@keyframes node{to{transform:scale(1.7);opacity:.35}}
+@media(prefers-reduced-motion:reduce){.signal,.trace,.node{animation:none}}
+</style>
+<text x="55" y="48" fill="#68d2ff" font-family="monospace" font-size="12" letter-spacing="4">COMMIT LOG / GITHUB ACTIVITY</text>
+<text x="55" y="105" fill="#f2f7ff" font-family="Georgia,serif" font-size="40">A year of building.</text>
+<text x="57" y="137" fill="#b5c7dc" font-family="Arial" font-size="15">Every contribution is a small signal of progress.</text>
+<path class="trace" d="M660 108H1138" stroke="#55d6ff" stroke-width="2" fill="none"/>
+<g class="signal" fill="#55d6ff"><circle cx="690" cy="108" r="5"/><circle cx="810" cy="108" r="5"/><circle cx="930" cy="108" r="5"/><circle cx="1050" cy="108" r="5"/></g>
+<g fill="none" stroke="#55d6ff" opacity=".55"><circle class="node" cx="690" cy="108" r="12"/><circle class="node" cx="930" cy="108" r="12"/><circle class="node" cx="1050" cy="108" r="12"/></g>
+<text x="1138" y="158" text-anchor="end" fill="#6f9fc8" font-family="monospace" font-size="10">KEEP SHOWING UP · KEEP SHIPPING</text>
+</svg>
