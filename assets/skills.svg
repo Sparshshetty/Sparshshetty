@@ -1,1 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360"><style>.tile{animation:p 4s ease-in-out infinite}@keyframes p{50%{stroke:#55d6ff}}</style><rect width="1200" height="360" rx="24" fill="#071426" stroke="#2f78b8"/><text x="55" y="55" fill="#68d2ff" font-family="monospace" font-size="12" letter-spacing="4">TOOLKIT</text><text x="55" y="105" fill="#f2f7ff" font-family="Georgia,serif" font-size="38">Tools of the trade.</text><g class="tile" fill="#0d2340" stroke="#285e91"><rect x="55" y="135" width="520" height="78" rx="12"/><rect x="610" y="135" width="520" height="78" rx="12"/><rect x="55" y="233" width="520" height="78" rx="12"/><rect x="610" y="233" width="520" height="78" rx="12"/></g><g fill="#68d2ff" font-family="monospace" font-size="11"><text x="78" y="164">01 / FRONTEND</text><text x="633" y="164">02 / BACKEND &amp; DATA</text><text x="78" y="262">03 / CLOUD &amp; TOOLS</text><text x="633" y="262">04 / AI &amp; COMPUTING</text></g><g fill="#f2f7ff" font-family="Arial" font-size="15"><text x="78" y="192">React · Next.js · JavaScript · TypeScript · HTML · CSS</text><text x="633" y="192">Python · MySQL · MongoDB · REST APIs · MVC</text><text x="78" y="290">AWS · Git · GitHub · Postman · Figma</text><text x="633" y="290">AI · PyTorch · CNN</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360"><style>.tile{animation:p 4s ease-in-out infinite}@keyframes p{50%{stroke:#55d6ff}}</style><rect width="1200" height="360" rx="24" fill="#071426" stroke="#2f78b8"/><text x="55" y="55" fill="#68d2ff" font-family="monospace" font-size="12" letter-spacing="4">TOOLKIT</text><text x="55" y="105" fill="#f2f7ff" font-family="Georgia,serif" font-size="38">Tools of the trade.</text><g class="tile" fill="#0d2340" stroke="#285e91"><rect x="55" y="135" width="520" height="78" rx="12"/><rect x="610" y="135" width="520" height="78" rx="12"/><rect x="55" y="233" width="520" height="78" rx="12"/><rect x="610" y="233" width="520" height="78" rx="12"/></g><g fill="#68d2ff" font-family="monospace" font-size="11"><text x="78" y="164">01 / FRONTEND</text><text x="633" y="164">02 / BACKEND &amp; DATA</text><text x="78" y="262">03 / CLOUD &amp; TOOLS</text><text x="633" y="262">04 / AI &amp; COMPUTING</text></g><g fill="#f2f7ff" font-family="Arial" font-size="15"><text x="78" y="192">React · Next.js · JavaScript · TypeScript · HTML · CSS</text><text x="633" y="192">Python · MySQL · MongoDB · REST APIs · MVC</text><text x="78" y="290">AWS · Git · GitHub · Postman · Figma</text><text x="633" y="290">AI · PyTorch · CNN</text></g>
+<style>
+.motion-sweep{stroke-dasharray:70 900;animation:motionDash 7s linear infinite}
+.motion-orbit{transform-box:fill-box;transform-origin:center;animation:motionOrbit 12s linear infinite}
+.motion-pulse{transform-box:fill-box;transform-origin:center;animation:motionPulse 2.8s ease-in-out infinite}
+.motion-drift{animation:motionDrift 5s ease-in-out infinite}
+@keyframes motionDash{to{stroke-dashoffset:-970}}
+@keyframes motionOrbit{to{transform:rotate(360deg)}}
+@keyframes motionPulse{0%,100%{opacity:.28;transform:scale(.86)}50%{opacity:1;transform:scale(1.16)}}
+@keyframes motionDrift{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){.motion-sweep,.motion-orbit,.motion-pulse,.motion-drift{animation:none}}
+</style>
+<g pointer-events="none" fill="none">
+ <path class="motion-sweep" d="M18 344H1182" stroke="#59d9ff" stroke-width="1.5" opacity=".75"/>
+ <g class="motion-orbit" transform="translate(1134 34)">
+  <circle r="20" stroke="#55d6ff" stroke-width="1" opacity=".45"/>
+  <circle r="29" stroke="#55d6ff" stroke-width="1" stroke-dasharray="3 8" opacity=".7"/>
+  <circle cx="29" cy="0" r="3" fill="#8be7ff" stroke="none"/>
+ </g>
+ <circle class="motion-pulse" cx="1158" cy="320" r="5" fill="#68d2ff" opacity=".8"/>
+ <circle class="motion-drift" cx="1110" cy="320" r="3" fill="#68d2ff" opacity=".65"/>
+</g></svg>
