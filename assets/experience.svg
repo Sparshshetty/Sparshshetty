@@ -1,1 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260"><style>.bar{animation:p 3s ease-in-out infinite}@keyframes p{50%{opacity:.4}}</style><rect width="1200" height="260" rx="24" fill="#071426" stroke="#2f78b8"/><text x="55" y="55" fill="#68d2ff" font-family="monospace" font-size="12" letter-spacing="4">EXPERIENCE</text><text x="55" y="105" fill="#f2f7ff" font-family="Georgia,serif" font-size="38">Building for the real world.</text><rect x="55" y="137" width="1090" height="86" rx="12" fill="#0d2340" stroke="#285e91"/><rect class="bar" x="55" y="137" width="7" height="86" rx="3" fill="#55d6ff"/><text x="83" y="171" fill="#f2f7ff" font-family="Arial" font-size="19" font-weight="700">Full Stack Developer Intern</text><text x="83" y="198" fill="#b5c7dc" font-family="Arial" font-size="14">Eduphoenix Solutions · Bengaluru</text><text x="1110" y="174" fill="#68d2ff" text-anchor="end" font-family="monospace" font-size="13">JUL 2026 — OCT 2026</text><text x="1110" y="198" fill="#6f9fc8" text-anchor="end" font-family="monospace" font-size="10">INTERNSHIP</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260"><style>.bar{animation:p 3s ease-in-out infinite}@keyframes p{50%{opacity:.4}}</style><rect width="1200" height="260" rx="24" fill="#071426" stroke="#2f78b8"/><text x="55" y="55" fill="#68d2ff" font-family="monospace" font-size="12" letter-spacing="4">EXPERIENCE</text><text x="55" y="105" fill="#f2f7ff" font-family="Georgia,serif" font-size="38">Building for the real world.</text><rect x="55" y="137" width="1090" height="86" rx="12" fill="#0d2340" stroke="#285e91"/><rect class="bar" x="55" y="137" width="7" height="86" rx="3" fill="#55d6ff"/><text x="83" y="171" fill="#f2f7ff" font-family="Arial" font-size="19" font-weight="700">Full Stack Developer Intern</text><text x="83" y="198" fill="#b5c7dc" font-family="Arial" font-size="14">Eduphoenix Solutions · Bengaluru</text><text x="1110" y="174" fill="#68d2ff" text-anchor="end" font-family="monospace" font-size="13">JUL 2026 — OCT 2026</text><text x="1110" y="198" fill="#6f9fc8" text-anchor="end" font-family="monospace" font-size="10">INTERNSHIP</text>
+<style>
+.motion-sweep{stroke-dasharray:70 900;animation:motionDash 7s linear infinite}
+.motion-orbit{transform-box:fill-box;transform-origin:center;animation:motionOrbit 12s linear infinite}
+.motion-pulse{transform-box:fill-box;transform-origin:center;animation:motionPulse 2.8s ease-in-out infinite}
+.motion-drift{animation:motionDrift 5s ease-in-out infinite}
+@keyframes motionDash{to{stroke-dashoffset:-970}}
+@keyframes motionOrbit{to{transform:rotate(360deg)}}
+@keyframes motionPulse{0%,100%{opacity:.28;transform:scale(.86)}50%{opacity:1;transform:scale(1.16)}}
+@keyframes motionDrift{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){.motion-sweep,.motion-orbit,.motion-pulse,.motion-drift{animation:none}}
+</style>
+<g pointer-events="none" fill="none">
+ <path class="motion-sweep" d="M18 244H1182" stroke="#59d9ff" stroke-width="1.5" opacity=".75"/>
+ <g class="motion-orbit" transform="translate(1134 34)">
+  <circle r="20" stroke="#55d6ff" stroke-width="1" opacity=".45"/>
+  <circle r="29" stroke="#55d6ff" stroke-width="1" stroke-dasharray="3 8" opacity=".7"/>
+  <circle cx="29" cy="0" r="3" fill="#8be7ff" stroke="none"/>
+ </g>
+ <circle class="motion-pulse" cx="1158" cy="220" r="5" fill="#68d2ff" opacity=".8"/>
+ <circle class="motion-drift" cx="1110" cy="220" r="3" fill="#68d2ff" opacity=".65"/>
+</g></svg>
