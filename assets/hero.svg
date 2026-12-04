@@ -16,4 +16,25 @@
 <!-- seated person in chair, ponytail, side profile looking at monitor -->
 <g class="float"><path d="M690 300Q650 285 650 350V468H810V360Q805 295 748 287Z" fill="#102b4a" stroke="#315d88" stroke-width="3"/><path d="M715 452L696 518M790 452L812 518" stroke="#416b91" stroke-width="13" stroke-linecap="round"/><path d="M681 518H830" stroke="#416b91" stroke-width="8" stroke-linecap="round"/>
 <path d="M760 178Q800 133 820 194Q827 231 792 247Q803 205 770 205Z" fill="#07101c"/><ellipse cx="770" cy="220" rx="47" ry="58" fill="#c98e7c"/><path d="M724 213Q722 159 773 159Q821 164 817 219Q793 185 757 190Q737 196 724 213" fill="#101a2b"/><path d="M812 224Q824 233 832 228" stroke="#9b5d59" stroke-width="3" fill="none"/><circle cx="790" cy="218" r="3" fill="#18263b"/><path d="M740 278Q760 258 796 269Q843 284 858 360L824 432H696Q700 320 740 278Z" fill="#163b60" stroke="#315d88" stroke-width="2"/><path d="M815 309Q850 327 886 365" stroke="#c98e7c" stroke-width="18" fill="none" stroke-linecap="round"/><path d="M886 365L930 365" stroke="#c98e7c" stroke-width="16" fill="none" stroke-linecap="round"/></g>
-<text x="1310" y="525" fill="#6e8eaf" font-family="monospace" font-size="11" text-anchor="end">01 / PROFILE</text></svg>
+<text x="1310" y="525" fill="#6e8eaf" font-family="monospace" font-size="11" text-anchor="end">01 / PROFILE</text>
+<style>
+.motion-sweep{stroke-dasharray:70 900;animation:motionDash 7s linear infinite}
+.motion-orbit{transform-box:fill-box;transform-origin:center;animation:motionOrbit 12s linear infinite}
+.motion-pulse{transform-box:fill-box;transform-origin:center;animation:motionPulse 2.8s ease-in-out infinite}
+.motion-drift{animation:motionDrift 5s ease-in-out infinite}
+@keyframes motionDash{to{stroke-dashoffset:-970}}
+@keyframes motionOrbit{to{transform:rotate(360deg)}}
+@keyframes motionPulse{0%,100%{opacity:.28;transform:scale(.86)}50%{opacity:1;transform:scale(1.16)}}
+@keyframes motionDrift{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){.motion-sweep,.motion-orbit,.motion-pulse,.motion-drift{animation:none}}
+</style>
+<g pointer-events="none" fill="none">
+ <path class="motion-sweep" d="M18 574H1382" stroke="#59d9ff" stroke-width="1.5" opacity=".75"/>
+ <g class="motion-orbit" transform="translate(1334 34)">
+  <circle r="20" stroke="#55d6ff" stroke-width="1" opacity=".45"/>
+  <circle r="29" stroke="#55d6ff" stroke-width="1" stroke-dasharray="3 8" opacity=".7"/>
+  <circle cx="29" cy="0" r="3" fill="#8be7ff" stroke="none"/>
+ </g>
+ <circle class="motion-pulse" cx="1358" cy="550" r="5" fill="#68d2ff" opacity=".8"/>
+ <circle class="motion-drift" cx="1310" cy="550" r="3" fill="#68d2ff" opacity=".65"/>
+</g></svg>
